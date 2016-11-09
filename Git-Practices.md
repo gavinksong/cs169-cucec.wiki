@@ -1,5 +1,3 @@
-# Git with it
-
 Hello, fellow potatoes! As you know, we have some house rules when it comes to git. Unfortunately, we've had a few incidents where people didn't seem to quite understand what was going on, so let this be a point of reference. This is your friendly neighborhood guide on how to git safely, and it is here to help.
 
 ## House Rules
