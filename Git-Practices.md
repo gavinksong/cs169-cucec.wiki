@@ -55,6 +55,25 @@ Now, you must push your rebased branch to Github. **However**, since rebasing is
 
 Normally, force pushing is ill-advised, but it's okay here since we promised not to touch each other's branches.
 
+### Afterwards
+
+After your pull request has either been merged or closed, kindly visit our [branches page](https://github.com/gavinksong/cs169-cucec/branches) and remove your branch. In fact, go ahead and remove any branch that is marked either **Merged** or **Closed**, while taking care not to touch any that are neither.
+
+If you'd like to push additional changes, do NOT apply them to a branch that has already been merged. Instead, restart the cycle and follow the steps outlined here from the very beginning. If you do commit to an unusable branch on accident, please create a new branch and cherry-pick your commits onto it:
+
+    git checkout master
+    git pull origin master
+    git checkout -b <new-branch>
+    git cherry-pick <commit-id>
+
+You can cherry-pick multiple commits at a time. Alternatively, you can perform a rebase, which might be faster but slightly harder to understand:
+
+    git fetch origin master
+    git checkout <old-branch>
+    git rebase --onto origin/master HEAD~N HEAD
+
+Replace N with the number of new commits that you've made since the branch was merged. This method will replace your old branch with the rebased branch. From here, if you've already deleted the branch on Github, you can push the branch to the repository as you normally would. If not, you can either force push the branch to the repo or create a new branch with `git checkout -b <branch-name>` and do a regular push.
+
 ## Tips
 
 Just really quick, a few small commands that are really useful/lifesaving. You can look them up on your own.
@@ -62,5 +81,4 @@ Just really quick, a few small commands that are really useful/lifesaving. You c
 - `git commit --amend`
 - `git rebase -i`
 - `git reflog`
-- `git cherry-pick`
 - `git stash`
