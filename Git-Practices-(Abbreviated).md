@@ -4,7 +4,8 @@ check out Gavin's Git Practices page. With that, let's begin.
     git checkout master
     git pull origin master
     git checkout -b <feature-name>
-    # Work on your feature, adding changed/new files and making commits. When finished, continue with next step.
+    # Work on your feature, adding changed/new files and making commits.
+    # When finished, continue with next step.
     git checkout master
     git pull origin master
     git checkout <feature-name>
