@@ -16,7 +16,7 @@ Never push directly to a branch that you did not create on Github. If you would 
 
 ### No merge commits.
 
-Always rebase. Basically, you should never run `git merge` or `git pull` -- you can run 'git pull' in master if you don't work on it. These commands create a weird little node in our branch called a "merge commit" that can cause endless pain down the road. Get the details on what you should do instead below.
+Always rebase. Basically, you should never run `git merge` or `git pull` -- you can run `git pull` in master if you don't work on it. These commands create a weird little node in our branch called a "merge commit" that can cause endless pain down the road. Get the details on what you should do instead below.
 
 ### Somebody else must approve your pull requests.
 
