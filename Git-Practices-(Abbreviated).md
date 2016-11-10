@@ -9,7 +9,7 @@ check out Gavin's Git Practices page. With that, let's begin.
     git checkout master
     git pull origin master
     git checkout <feature-name>
-    git rebase master`
+    git rebase master
     git push origin
 
 Once this is finished, go back to beginning and begin working on a new feature.
