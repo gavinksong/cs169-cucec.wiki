@@ -12,7 +12,7 @@ check out Gavin's Git Practices page. With that, let's begin.
     git rebase master
     # If there is a conflict, git add the files that you have resolved
     # Then, git rebase --continue
-    git push origin
+    git push origin <feature-name>
 
 Once this is finished, see GitHub Practices to make a pull request. Then, go back to beginning and begin working on a new feature.
 ***
