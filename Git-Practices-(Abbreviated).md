@@ -1,0 +1,20 @@
+Hello, fellow potatoes! This tutorial is an extremely simplified version of Git Practices. If you want an in-depth approach,
+check out Gavin's Git Practices page. With that, let's begin.
+
+    git checkout master
+    git pull origin master
+    git checkout -b <feature-name>
+    # Work on your feature, adding changed/new files and making commits. When finished, continue with next step.
+    git checkout master
+    git pull origin master
+    git checkout <feature-name>
+    git rebase master`
+    git push origin
+
+Once this is finished, go back to beginning and begin working on a new feature.
+DISCLAIMERS: 
+- Master can be updated smoothly if you never work on it. So, don't work on it and there should be no problems when pulling.
+- The hard part will be the inevitable conflicts that arise when rebasing. We will cover this in another tutorial.
+- Never work on feature-name after you push. If you do, go to Git Practices. 
+
+
