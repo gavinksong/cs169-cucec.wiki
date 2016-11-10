@@ -1,5 +1,5 @@
 Hello, fellow potatoes! This tutorial is an extremely simplified version of Git Practices. If you want an in-depth approach,
-check out Gavin's Git Practices page.With that, let's begin.
+check out Gavin's Git Practices page. With that, let's begin.
 
     git checkout master
     git pull origin master
