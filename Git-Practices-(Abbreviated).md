@@ -14,7 +14,7 @@ check out Gavin's Git Practices page. With that, let's begin.
     # Then, git rebase --continue
     git push origin
 
-Once this is finished, see GitHub Practices to make a pull request.Then, go back to beginning and begin working on a new feature.
+Once this is finished, see GitHub Practices to make a pull request. Then, go back to beginning and begin working on a new feature.
 ***
 
 DISCLAIMERS: 
