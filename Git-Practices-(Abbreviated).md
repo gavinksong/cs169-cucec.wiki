@@ -22,4 +22,5 @@ DISCLAIMERS:
 - The hard part will be the inevitable conflicts that arise when rebasing. We will cover this in another tutorial.
 - Never work on feature-name after you push. If you do, go to Git Practices. 
 - This is assuming that this is the first time you are working on feature-name. If this is not the case, go to Git Practices.
+- If anything else goes wrong, go to Git Practices or ask the team for help.
 
