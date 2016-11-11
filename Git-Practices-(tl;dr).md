@@ -7,10 +7,9 @@ Work on your feature, adding changes and making commits. Once this is finished, 
 
     git push origin <feature-name>
 
-Then, make a pull request (see Github Practices if you don't know how). If Github tells you that your changes cannot be merged:
+Then, make a pull request (see Github Practices if you don't know how). If Github tells you that your changes cannot be merged, then from your feature branch run:
 
-    git fetch origin master
-    git rebase origin/master <feature-name>
+    git pull -r origin master
 
 If there is a conflict, resolve them and use `git add` to stage them. Then, `git rebase --continue`. Repeat until the rebase session ends.
 
