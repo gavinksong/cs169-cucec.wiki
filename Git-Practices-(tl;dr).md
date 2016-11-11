@@ -21,6 +21,6 @@ Now, go back to beginning and begin working on a new feature. :)
 ### NOTES
 - The hard part will be the inevitable conflicts that arise when rebasing. We will cover this in another tutorial.
 - Never work on a branch after its pull request is accepted. If you do, go to Git Practices. 
-- This is assuming that this is the first time you are working on feature-name. If this is not the case, go to Git Practices.
+- The above commands are only guaranteed to work if you follow all of them exactly without switching branches. If this is not the case, go to Git Practices.
 - If anything else goes wrong, go to Git Practices or ask the team for help.
 - This page was initially brought to you by Emilio.
