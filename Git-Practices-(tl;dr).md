@@ -20,7 +20,6 @@ Now, go back to beginning and begin working on a new feature. :)
 ***
 
 ### NOTES
-- Master can be updated smoothly if you never work on it. So, don't work on it and there should be no problems when pulling.
 - The hard part will be the inevitable conflicts that arise when rebasing. We will cover this in another tutorial.
 - Never work on a branch after its pull request is accepted. If you do, go to Git Practices. 
 - This is assuming that this is the first time you are working on feature-name. If this is not the case, go to Git Practices.
