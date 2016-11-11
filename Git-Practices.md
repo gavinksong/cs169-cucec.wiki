@@ -4,11 +4,11 @@ Hello, fellow potatoes! As you know, we have some house rules when it comes to g
 
 ### Don't touch the master branch.
 
-Never push directly to the master branch on Github. In other words, never run `git push origin master`. Also, as a general guideline, try not to make commits on the master branch on your local repository either. It'll simplify things.
+Never push directly to the master branch on Github. In other words, never run `git push origin master`. Also, as a general guideline, try not to make commits on the master branch on your local repository either. It'll simplify things for you.
 
 ### Create a new branch for each new feature.
 
-From your local git repository, you can run `git branch` to see which branch you're on. From there, you can run `git branch <branch-name>` to create a new branch (except obviously replace `<branch-name>` with whatever you want to call your new branch). You can switch to the branch with `git checkout <branch-name>`. Alternatively, `git checkout -b <branch-name>` creates a branch and immediately switch to it.
+From your local git repository, you can run `git branch` to see which branch you're on. From there, you can run `git branch <branch-name>` to create a new branch (except obviously replace `<branch-name>` with whatever you want to call your new branch). You can switch to the branch with `git checkout <branch-name>`. Alternatively, use `git checkout -b <branch-name>` to create a branch and immediately switch to it.
 
 ### Don't touch anybody else's branches.
 
@@ -26,7 +26,12 @@ After you've added all your changes and you push your branch to Github, you must
 
 ### Creating a new branch.
 
-This is step one. You probably want to branch off an updated version of `master`, so you run the following commands:
+This is step one. You probably want to branch off an updated version of `master`, so you should run the following commands:
+
+    git fetch origin master
+    git checkout -b <branch-name> origin/master
+
+This will pretty much always work. Meanwhile, if you used the following more traditional method:
 
     git checkout master
     git pull origin master
@@ -34,7 +39,7 @@ This is step one. You probably want to branch off an updated version of `master`
 
 Problems might arise when you try to pull if you've made modifications to `master`. If you've only added commits at the tip of `master`, then you can try running `git reset --hard origin/master` before pulling. If this doesn't work, you can either try a force pull (`git pull -f origin master`) or go for a hail mary reset (`git reset --hard HEAD~20`).
 
-Note that all of these solutions will destroy any changes you've made to `master`. You can save them by creating a new branch first (`git branch <branch-name`).
+Note that any of these solutions will destroy any changes you've made to `master`. You can save them by creating a new branch first (`git branch <branch-name`).
 
 ### Creating a Pull Request
 
@@ -61,14 +66,11 @@ After your pull request has either been merged or closed, kindly visit our [bran
 
 If you'd like to push additional changes, do NOT apply them to a branch that has already been merged. Instead, restart the cycle and follow the steps outlined here from the very beginning. If you do commit to an unusable branch on accident, please create a new branch and cherry-pick your commits onto it:
 
-    git checkout master
-    git pull origin master
-    git checkout -b <new-branch>
+    git checkout -b <new-branch> origin/master
     git cherry-pick <commit-id>
 
 You can cherry-pick multiple commits at a time. Alternatively, you can perform a rebase, which might be faster but slightly harder to understand:
 
-    git fetch origin master
     git checkout <old-branch>
     git rebase --onto origin/master HEAD~N HEAD
 
