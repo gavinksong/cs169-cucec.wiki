@@ -24,3 +24,4 @@ Now, go back to beginning and begin working on a new feature. :)
 - Never work on a branch after its pull request is accepted. If you do, go to Git Practices. 
 - This is assuming that this is the first time you are working on feature-name. If this is not the case, go to Git Practices.
 - If anything else goes wrong, go to Git Practices or ask the team for help.
+- This page was initially brought to you by Emilio.
