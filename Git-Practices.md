@@ -31,7 +31,7 @@ This is step one. You probably want to branch off an updated version of `master`
     git fetch origin master
     git checkout -b <branch-name> origin/master
 
-This will pretty much always work. Meanwhile, if you used the following more traditional method:
+This will pretty much always work, and it has the added bonus that your branch will track the master branch. Meanwhile, if you used the following more traditional method:
 
     git checkout master
     git pull origin master
@@ -43,7 +43,7 @@ Note that any of these solutions will destroy any changes you've made to `master
 
 ### Creating a Pull Request
 
-After you've made all of your changes, you can push your branch to this repository by running `git push origin <branch-name>` or, if you're currently on the branch, `git push origin HEAD`. Then, open up our [Github page](https://github.com/gavinksong/cs169-cucec#cs169-project-china-us-cultural-exchange-center) on your web browser. Switch over to your branch from the drop-down menu, and then click "New pull request".
+After you've made all of your changes, you can push your branch to this repository by running `git push origin <branch-name>` or, if you're currently on the branch, just `git push`. Then, open up our [Github page](https://github.com/gavinksong/cs169-cucec#cs169-project-china-us-cultural-exchange-center) on your web browser. Switch over to your branch from the drop-down menu, and then click "New pull request".
 
 ### Rebasing
 
@@ -54,7 +54,7 @@ Once you've created your pull request, Github might tell you that it **can't aut
 
 This will begin a rebase session. One by one, git will begin applying the new commits from your branch onto a copy of the updated `master` branch. If there are any conflicts, git will stop and ask you to resolve them. Run `git status` to see where the conflicts are. After you resolve the conflicts in a file, run `git add <filename>` to stage the changes. After you've resolved all conflicts, run `git rebase --continue`, and git will apply the modified commit to the branch. After git has applied all the commits, it will replace your old branch with this new rebased branch.
 
-Now, you must push your rebased branch to Github. **However**, since rebasing is a process that inserts new commits in the middle of the branch and modifies commits at the tip of the branch, a vanilla `git push origin <branch-name>` won't work. Instead, you must perform a force push:
+Now, you must push your rebased branch to Github. **However**, since rebasing is a process that inserts new commits in the middle of the branch and modifies commits at the tip of the branch, a vanilla `git push` won't work. Instead, you must perform a force push:
 
     git push -f origin <branch-name>
 
