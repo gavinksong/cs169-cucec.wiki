@@ -72,7 +72,7 @@ If you'd like to push additional changes, do NOT apply them to a branch that has
 You can cherry-pick multiple commits at a time. Alternatively, you can perform a rebase, which might be faster but slightly harder to understand:
 
     git checkout <old-branch>
-    git rebase --onto origin/master HEAD~N HEAD
+    git rebase --onto origin/master HEAD~N
 
 Replace N with the number of new commits that you've made since the branch was merged. This method will replace your old branch with the rebased branch. From here, if you've already deleted the branch on Github, you can push the branch to the repository as you normally would. If not, you can either force push the branch to the repo or create a new branch with `git checkout -b <branch-name>` and do a regular push.
 
