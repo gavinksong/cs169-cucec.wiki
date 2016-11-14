@@ -2,22 +2,21 @@
 
 ## Set up Development
 1. run `git clone git@github.com:gavinksong/cs169-cucec.git`
-1. change directory to _cs169-cucec_
+1. change directory to **cs169-cucec**
 1. run `bundle install --without production`
-1. run rake db:schema:load
-1. run `rails server` (local) or _rails server -p $PORT -b $IP (c9 IDE) _
+1. run `rake db:schema:load`
+1. run `rails server`(local) or `rails server -p $PORT -b $IP`(c9 IDE)
 
 
 ## Running Tests 
-**(best practice to use bundle exec before all the following commands)**
-### all tests
+**Best practice to use `bundle exec` before all the following commands**
+### All tests
 `rake`
 
-### cucumber tests
+### Cucumber tests
 `run rake cucumber`
 
-**for specific feature files**
-run `cucumber feature/admin_upload.feature`
+run `cucumber feature/admin_upload.feature` for specific feature files
 
 **for specific tags**
 run `cucucmber --tags @all_mentor_tests`
