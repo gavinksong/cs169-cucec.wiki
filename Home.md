@@ -34,7 +34,7 @@ watches for changing files and reruns the tests
 
 ## Submitting Pull Requests
 1. After pushing into a feature/bug/release branch
-1. navigate to main page for cs169-cucec and click > **New pull request**
-1. add a _title_ and _description_
-1. assign a fellow team member to review the PR
-1. click > Create pull request
+1. Navigate to main page for cs169-cucec and click > New pull request
+1. Add a _Title_ and _Description_
+1. Assign a fellow team member to review the PR
+1. Click > Create pull request
