@@ -4,8 +4,13 @@
 run `git clone git@github.com:gavinksong/cs169-cucec.git`
 
 change directory to _cs169-cucec_
+
+
 run `bundle install --without production`
+
+
 run rake db:schema:load
+
 run `rails server` (local) or _rails server -p $PORT -b $IP (c9 IDE) _
 
 ## Running Tests 
