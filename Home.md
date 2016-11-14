@@ -14,14 +14,14 @@
 run `rake`
 
 ### Cucumber tests
-run `rake cucumber`
+run `cucumber` or `rake cucumber`
 
 run `cucumber feature/admin_upload.feature` for specific feature files
 
 run `cucumber --tags @all_mentor_tests` for specific tags
 
 ### Rspec tests
-run `rake spec`
+run `rspec`
 
 run `rspec spec/mentors_contoller_spec.rb` for specific spec files
 
