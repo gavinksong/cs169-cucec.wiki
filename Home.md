@@ -9,10 +9,9 @@ run `rails server` (local) or _rails server -p $PORT -b $IP (c9 IDE) _
 
 
 
-**Running Tests (best practice to use bundle exec before all the following commands)**
-all tests
+## Running Tests (best practice to use bundle exec before all the following commands)
+### all tests
 rake
-
 cucumber tests
 run rake cucumber
 for specific feature files
@@ -20,21 +19,20 @@ run cucumber feature/admin_upload.feature
 for specific tags
 run cucucmber --tags @all_mentor_tests
 
-rspec tests
+### rspec tests
 run rake rspec
 
-for specific spec files
+**for specific spec files**
 run rspec spec/mentors_contoller_spec.rb
 
-for specific lines
+**for specific lines**
 run rspec spec/mentors_contoller_spec.rb:15
 
-
-run guard for testing automation
+### for testing automation
 guard
 
-Submitting Pull Requests
-After pushing feature/bug/release branch
-navigate to cs169-cucec and click
-add a title and description
-assign a fellow team member to review the PR
+## Submitting Pull Requests
+1. After pushing feature/bug/release branch
+1. navigate to cs169-cucec and click
+1. add a title and description
+1. assign a fellow team member to review the PR
