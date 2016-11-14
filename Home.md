@@ -7,16 +7,15 @@ run `bundle install --without production`
 run rake db:schema:load
 run `rails server` (local) or _rails server -p $PORT -b $IP (c9 IDE) _
 
-
-
-## Running Tests (best practice to use bundle exec before all the following commands)
+## Running Tests 
+**(best practice to use bundle exec before all the following commands)**
 ### all tests
 rake
-cucumber tests
+### cucumber tests
 run rake cucumber
-for specific feature files
+**for specific feature files**
 run cucumber feature/admin_upload.feature
-for specific tags
+**for specific tags**
 run cucucmber --tags @all_mentor_tests
 
 ### rspec tests
