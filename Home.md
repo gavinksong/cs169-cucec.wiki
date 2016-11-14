@@ -28,9 +28,7 @@ run `rspec spec/mentors_contoller_spec.rb` for specific spec files
 run `rspec spec/mentors_contoller_spec.rb:15` for specific lines
 
 ### Testing automation
-run `guard`
-
-watches for changing files and reruns the tests
+run `guard` (watches for changing files and reruns the tests)
 
 
 ## Submitting Pull Requests
