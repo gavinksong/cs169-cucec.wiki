@@ -2,7 +2,7 @@
 
 ## Set up Development
 1. run `git clone git@github.com:gavinksong/cs169-cucec.git`
-1. change directory to **cs169-cucec**
+1. change directory into **cs169-cucec**
 1. run `bundle install --without production`
 1. run `rake db:schema:load`
 1. run `rails server`(local) or `rails server -p $PORT -b $IP`(c9 IDE)
@@ -14,28 +14,26 @@
 `rake`
 
 ### Cucumber tests
-`run rake cucumber`
+run `rake features`
 
 run `cucumber feature/admin_upload.feature` for specific feature files
 
-**for specific tags**
-run `cucucmber --tags @all_mentor_tests`
+run `cucucmber --tags @all_mentor_tests` for specific tags
 
-### rspec tests
-run `rake rspec`
+### Rspec tests
+run `rake spec`
 
-**for specific spec files**
-run `rspec spec/mentors_contoller_spec.rb`
+run `rspec spec/mentors_contoller_spec.rb` for specific spec files
 
-**for specific lines**
-run `rspec spec/mentors_contoller_spec.rb:15`
+run `rspec spec/mentors_contoller_spec.rb:15` for specific lines
 
-### for testing automation
-`guard`
+### Testing automation
+run `guard`
 
 
 ## Submitting Pull Requests
-1. After pushing feature/bug/release branch
-1. navigate to cs169-cucec and click
+1. After pushing into a feature/bug/release branch
+1. navigate to main page for cs169-cucec and click > New pull request
 1. add a title and description
 1. assign a fellow team member to review the PR
+1. click > Create pull request
