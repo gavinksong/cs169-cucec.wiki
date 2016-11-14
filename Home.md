@@ -29,6 +29,7 @@ run `rspec spec/mentors_contoller_spec.rb:15` for specific lines
 
 ### Testing automation
 run `guard`
+
 watches for changing files and reruns the tests
 
 
