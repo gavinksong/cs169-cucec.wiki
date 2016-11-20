@@ -21,7 +21,7 @@ run `cucumber feature/admin_upload.feature` for specific feature files
 run `cucumber --tags @all_mentor_tests` for specific tags
 
 ### Rspec tests
-run `rspec`
+run `rspec --color`
 
 run `rspec spec/mentors_contoller_spec.rb` for specific spec files
 
